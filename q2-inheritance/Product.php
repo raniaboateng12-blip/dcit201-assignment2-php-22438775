@@ -3,11 +3,7 @@ declare(strict_types=1);
 //Rania Boateng Akoto |Student ID: 22438775 | Question 2: inheritance.
 
 class Product{
-    public function __construct(
-    protected string $name,
-    protected float $price,
-    private string $sku
-    ){
+    public function __construct(protected string $name, protected float $price, private string $sku ){
         $name = trim($name);
         $sku = trim($sku);
 
